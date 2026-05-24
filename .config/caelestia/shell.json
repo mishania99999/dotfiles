@@ -1,0 +1,7 @@
+{
+    "services": {
+        "defaultPlayer": "spotify",
+        "visualiserBars": 60,
+        "weatherLocation": "Northampton"
+    }
+}

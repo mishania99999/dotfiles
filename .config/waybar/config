@@ -1,4 +1,7 @@
 {
+"margin-top": 6,
+"margin-left": 8,
+"margin-right": 8,
     "layer": "top",
     "position": "top",
     "spacing": 0,
@@ -7,25 +10,16 @@
         "custom/logo",
         "hyprland/workspaces"
     ],
-    "modules-center": [
-        "clock"
-    ],
+	"modules-center": [],
     "modules-right": [
+	"custom/weather",
         "tray",
         "memory",
         "network",
         "wireplumber",
-        "battery",
-        "custom/power"
+	"clock"
     ],
-    "wlr/taskbar": {
-        "format": "{icon}",
-        "on-click": "activate",
-        "on-click-right": "fullscreen",
-        "icon-theme": "WhiteSur",
-        "icon-size": 25,
-        "tooltip-format": "{title}"
-    },
+
     "hyprland/workspaces": {
         "on-click": "activate",
         "format": "{icon}",
@@ -136,5 +130,12 @@
         "format": "󰤆",
         "tooltip": false,
         "on-click": "~/.config/rofi/powermenu/type-2/powermenu.sh &"
+    },
+    "custom/weather": {
+        "exec": "~/.config/waybar/scripts/weather.sh",
+        "interval": 600,
+        "on-click": "~/.config/waybar/scripts/weather-toggle.sh",
+        "format": "{}",
+        "return-type": ""
     }
 }
