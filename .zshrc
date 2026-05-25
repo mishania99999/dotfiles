@@ -3,7 +3,7 @@
 
 export ZSH="$HOME/.oh-my-zsh"
 
-ZSH_THEME="agnosterzak"
+ZSH_THEME=""
 
 plugins=(
     git
@@ -41,4 +41,5 @@ SAVEHIST=10000
 setopt appendhistory
 alias dotfiles='/usr/bin/git --git-dir=/home/misha/.dotfiles/ --work-tree=/home/misha'
 eval "$(starship init zsh)"
+eval "$(zoxide init zsh)"
 alias dotfiles='/usr/bin/git --git-dir=/home/misha/.dotfiles/ --work-tree=/home/misha'

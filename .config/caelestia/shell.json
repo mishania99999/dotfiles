@@ -1,4 +1,14 @@
 {
+    "appearance": {
+        "transparency": {
+            "base": 0.36248336809551207,
+            "enabled": true,
+            "layers": 0.7071885788262371
+        }
+    },
+    "notifs": {
+        "fullscreen": "off"
+    },
     "services": {
         "defaultPlayer": "spotify",
         "visualiserBars": 60,
